@@ -28,7 +28,7 @@ dev = ["pytest", "ruff"]
 quip-cuopt-milp = "quip_solver_cuopt.cli:main"
 
 [project.urls]
-Repository = "https://gitlab.com/quip.network/quip-solver-cuopt"
+Repository = "https://github.com/QuipNetwork/quip-solver-cuopt"
 
 [tool.setuptools.packages.find]
 include = ["quip_solver_cuopt*"]
