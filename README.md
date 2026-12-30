@@ -1,6 +1,6 @@
 # quip-solver-cuopt
 
-NVIDIA cuOpt MILP Ising miner for the [quip.network](https://gitlab.com/quip.network)
+NVIDIA cuOpt MILP Ising miner for the [quip.network](https://github.com/QuipNetwork)
 protocol version 2. Package name: `quip_solver_cuopt`. Binary: `quip-cuopt-milp`.
 
 Each Ising job is cast as a mixed-integer linear program (binary spins as `x`,
